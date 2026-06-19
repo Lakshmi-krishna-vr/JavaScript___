@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    transition: 0.5s;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}
+
+.dark{
+    background-color: black;
+    color: white;
+}
+
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}

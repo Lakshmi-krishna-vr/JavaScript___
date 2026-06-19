@@ -1,0 +1,30 @@
+body{
+    font-family: Arial;
+    padding:20px;
+    background:rgb(31, 26, 188);
+    color:rgb(212, 198, 198);
+}
+
+.dark{
+    background:#1e1e1e;
+    color:rgb(199, 200, 204);
+}
+
+li{
+    margin:10px 0;
+}
+
+.completed{
+    text-decoration: line-through;
+    color:green;
+}
+
+button{
+    margin-left:5px;
+    padding:5px 10px;
+}
+
+input,textarea{
+    padding:8px;
+    width:300px;
+}

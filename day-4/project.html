@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Productivity Dashboard</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<h1>Personal Productivity Dashboard</h1>
+
+<button id="themeBtn">Toggle Theme</button>
+
+<hr>
+
+
+<h2>Profile</h2>
+
+<input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="role" placeholder="Role">
+
+<button onclick="saveProfile()">Save Profile</button>
+
+<div id="profileDisplay"></div>
+
+<hr>
+
+
+<h2>Task Management</h2>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+
+<hr>
+
+
+<h2>Notes</h2>
+
+<textarea id="noteInput" rows="4" cols="40"></textarea>
+<br>
+<button onclick="addNote()">Save Note</button>
+
+<ul id="noteList"></ul>
+
+<hr>
+
+<h2>Dashboard Statistics</h2>
+
+<p>Total Tasks: <span id="totalTasks">0</span></p>
+<p>Completed Tasks: <span id="completedTasks">0</span></p>
+<p>Pending Tasks: <span id="pendingTasks">0</span></p>
+<p>Total Notes: <span id="totalNotes">0</span></p>
+
+<script src="project.js"></script>
+
+</body>
+</html>
